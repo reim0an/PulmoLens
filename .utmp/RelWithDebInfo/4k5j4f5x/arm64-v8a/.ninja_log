@@ -1,0 +1,10 @@
+# ninja log v5
+503	4302	7960939572113573	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	f3460bb190f08c97
+276	4325	7960939572113573	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	b935eb298fbb9a68
+171	4330	7960939572378602	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f6505935c91efa20
+2	4395	7960939573063483	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	77416c09e458f037
+633	4478	7960939573966072	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	90bb615e47477e2f
+756	4828	7960939577464126	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	b34e58c84c18e8a1
+385	4849	7960939577660806	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	1d1e21effabf03e3
+91	5016	7960939579349730	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	a24ad7975cf060f3
+5017	5708	7960939586321775	C:/UnityProjects/PulmoLens_v2/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4k5j4f5x/obj/arm64-v8a/libgame.so	fedb0aad985c850f

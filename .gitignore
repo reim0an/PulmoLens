@@ -1,0 +1,35 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Visual Studio / VS Code
+.vs/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.fbx
+Assets/Art/Model/
+
+Library/
+Temp/
+Logs/
+UserSettings/
+Build/
+Builds/
+*.fbx
+*.mp4
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+C:/UnityProjects/PulmoLens_v2/.utmp/RelWithDebInfo/4k5j4f5x/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/UnityProjects/PulmoLens_v2/.utmp/RelWithDebInfo/4k5j4f5x/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/UnityProjects/PulmoLens_v2/.utmp/RelWithDebInfo/4k5j4f5x/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/UnityProjects/PulmoLens_v2/.utmp/RelWithDebInfo/4k5j4f5x/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/UnityProjects/PulmoLens_v2/.utmp/RelWithDebInfo/4k5j4f5x/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
